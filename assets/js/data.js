@@ -106,7 +106,7 @@ window.STAIR = {
     },
     {
       name: "Aderinko Hussein Adekola",
-      aliases: ["Hussein A Aderinko"],
+      aliases: ["Hussein A Aderinko", "Hussein Aderinko"],
       group: "ms",
       role: "M.S. Student",
       since: "2025",
@@ -148,6 +148,30 @@ window.STAIR = {
      thrust: id from `thrusts` above
      links: any of pdf, arxiv, code, doi, slides  */
   publications: [
+    {
+      year: 2026, type: "conference", thrust: "trust",
+      venue: "BIBM 2026",
+      title: "Knowing When to Ask: Multi-Model Disagreement as a Triage Signal for Biomedical Concept-Mapping Quality",
+      authors: ["Hussein Aderinko", "Abodunrin Ojetola", "Shibbir Ahmed"],
+      venueFull: "IEEE International Conference on Bioinformatics and Biomedicine (BIBM), 2026. Accepted.",
+      links: {}
+    },
+    {
+      year: 2026, type: "conference", thrust: "agents",
+      venue: "AAAI FSS 2026",
+      title: "Uncovering the Security Debt of Machine Unlearning in Agentic Deployment",
+      authors: ["Md Khairul Azman", "Shibbir Ahmed"],
+      venueFull: "3rd Symposium on AI Trustworthiness and Risk Assessment for Challenged Contexts (ATRACC), AAAI Fall Symposium Series, Proceedings Vol. 10 No. 1, pp. 237–242. Arlington, VA, USA, November 2026.",
+      links: {}
+    },
+    {
+      year: 2026, type: "conference", thrust: "llm4se",
+      venue: "AAAI FSS 2026",
+      title: "Executable Specifications as First-Class Independent Verification and Validation Artifacts for Quantum Information and Machine Learning",
+      authors: ["Ragib Shahariar Ayon", "Shibbir Ahmed"],
+      venueFull: "2nd Symposium on Quantum Information & Machine Learning, AAAI Fall Symposium Series, Proceedings Vol. 10 No. 1, pp. 704–708. Arlington, VA, USA, November 2026.",
+      links: { arxiv: "https://arxiv.org/abs/2611.10023" }
+    },
     {
       year: 2026, type: "journal", thrust: "agents",
       venue: "EMSE 2026",
@@ -274,6 +298,8 @@ window.STAIR = {
   /* ---------------- News (newest first) ----------------
      tag: "award" | "paper" | "talk" | "people" | "service"  */
   news: [
+    { date: "Nov 2026", tag: "paper", text: "Hussein Aderinko&rsquo;s paper <i>Knowing When to Ask: Multi-Model Disagreement as a Triage Signal for Biomedical Concept-Mapping Quality</i> was accepted at <b>IEEE BIBM 2026</b>. Congratulations, Hussein!" },
+    { date: "Nov 2026", tag: "paper", text: "Two papers at the <b>AAAI Fall Symposium Series 2026</b> in Arlington, VA: Khairul Azman presented <i>Uncovering the Security Debt of Machine Unlearning in Agentic Deployment</i> at ATRACC, and Ragib Shahariar Ayon&rsquo;s paper on executable specifications for verification and validation in quantum information and machine learning appeared at the Quantum Information &amp; Machine Learning symposium." },
     { date: "2026", tag: "paper", text: "Our paper on evaluating LLMs for automated bug labeling from Stack Overflow posts was accepted at <b>Empirical Software Engineering (EMSE)</b>." },
     { date: "Oct 2026", tag: "award", text: "<i>When Agents Fail: A Comprehensive Study of Bugs in LLM Agents with Automated Labeling</i> received a <b>Distinguished Paper Award at ISSRE 2026</b>!" },
     { date: "Oct 2026", tag: "paper", text: "Two papers at <b>ISSRE 2026</b> in Limassol, Cyprus, on bugs in LLM agents and on replicating buggy and correct data science code." },
